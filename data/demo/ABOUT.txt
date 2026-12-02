@@ -1,0 +1,4 @@
+label: demo / 演示 / sample
+These CSV files are synthetic daily bars written by `python -m paperdesk write-demo`.
+它们是合成日线，不是交易所行情，不是实盘记录，也不是交易建议。
+Do not treat the path as a forecast or as a track record.

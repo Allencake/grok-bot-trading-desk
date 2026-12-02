@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "paperdesk"
+version = "0.1.0"
+description = "Paper-only research desk for a chief of staff and six roles. No live orders."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Allencake" }]
+dependencies = []
+
+[project.scripts]
+paperdesk = "paperdesk.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
